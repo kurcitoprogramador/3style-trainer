@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/img/banner.webp" alt="3Style Trainer sobre una rueda de memoria de Giordano Bruno de 1582" width="100%">
+
 # 3Style Trainer
 
 **¿Y este par cómo era?** Entrenador para resolver el cubo Rubik a ciegas: te tira un par de letras, piensas el algoritmo, tocas la pantalla y te lo muestra. Además trae un entrenador de memo con cronómetro.
@@ -84,3 +86,7 @@ Prefiero decírtelo yo antes de que lo descubras:
 - **La paridad se descarga pero no se ve.** Esa pestaña se baja y se guarda con las demás, pero ninguna pantalla la muestra todavía.
 - **En pantalla grande se estira.** Funciona, pero se nota que la pensé para el celular.
 - **Las letras son las mías.** Los sets, los algoritmos y las letras del memo siguen mi esquema. Si usas otro, te toca cambiar la hoja y las listas del código.
+
+## La imagen del banner
+
+Es una [rueda de memoria de Giordano Bruno](https://commons.wikimedia.org/wiki/File:Opera_Latine_Conscripta,_Volume_2_-_p123.png), diseño de 1582, tomada de *Opera Latine Conscripta*, vol. 2 (Nápoles, 1879-1891). Está en dominio público. La saqué de Wikimedia Commons, la recorté y le cambié el color. Bruno combinaba letras en ruedas para convertirlas en imágenes y acordarse de ellas, que es lo mismo que hago yo con los pares de letras.
