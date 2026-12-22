@@ -89,4 +89,4 @@ Prefiero decírtelo yo antes de que lo descubras:
 
 ## La imagen del banner
 
-Es una [rueda de memoria de Giordano Bruno](https://commons.wikimedia.org/wiki/File:Opera_Latine_Conscripta,_Volume_2_-_p123.png), diseño de 1582, tomada de *Opera Latine Conscripta*, vol. 2 (Nápoles, 1879-1891). Está en dominio público. La saqué de Wikimedia Commons, la recorté y le cambié el color. Bruno combinaba letras en ruedas para convertirlas en imágenes y acordarse de ellas, que es lo mismo que hago yo con los pares de letras.
+Es una [rueda de memoria de Giordano Bruno](https://commons.wikimedia.org/wiki/File:Opera_Latine_Conscripta,_Volume_2_-_p123.png), diseño de 1582, sacada de la reedición de *De umbris idearum* en *Opera Latine Conscripta*, vol. II, parte 1 (Nápoles, 1886). Está en dominio público. La saqué de Wikimedia Commons, la recorté y le cambié el color. Bruno combinaba letras en ruedas para convertirlas en imágenes y acordarse de ellas, que es lo mismo que hago yo con los pares de letras.
